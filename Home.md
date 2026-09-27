@@ -88,13 +88,19 @@ bash engine.sh list
 
 ---
 
-## 4. Module Documentation Index
+## 4. Documentation Index
 
 Explore the detailed tutorials for each component:
 
+### Core Inference Engines
 1. **[Diffusers Engine Tutorial](Diffusers-Engine)**: Deploying FLUX.1-dev, SDXL, CyberRealistic XL, and dynamic hot-swapping of LoRAs.
 2. **[LLM Engine Tutorial](LLM-Engine)**: vLLM and Ollama setup, OpenAI-compatible streaming endpoints, and TTFT benchmarks.
 3. **[ComfyUI Engine Tutorial](ComfyUI-Engine)**: Headless ComfyUI runner, API client integration, and workflow execution.
 4. **[Multimodal Engines Tutorial](Multimodal-Engines)**: Vision-Language (Qwen2-VL), Audio (Whisper), Vector Embeddings (MiniLM), and Video (CogVideoX).
-5. **[Networking & Remote Access](Tunnels-and-Security)**: Connecting local workstations via Tailscale, Cloudflare, and VS Code Remote.
-6. **[Safeguards & Cost Control](Watchdog-and-Cost-Control)**: Compute unit guardian, idle monitor, and automated teardown.
+
+### Studio & Applied Workflows
+5. **[Precision Inpainting & Styling Tutorial](Precision-Inpainting-and-Editing)**: Garment replacement, commercial apparel styling, and 100% identity retention with FLUX.1-Fill.
+
+### Infrastructure & Operations
+6. **[Networking & Remote Access](Tunnels-and-Security)**: Connecting local workstations via Tailscale, Cloudflare, and VS Code Remote.
+7. **[Safeguards & Cost Control](Watchdog-and-Cost-Control)**: Compute unit guardian, idle monitor, and automated teardown.

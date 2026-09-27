@@ -6,6 +6,8 @@
   - **[LLM Engine](LLM-Engine)** ([中文](LLM-Engine-zh))
   - **[ComfyUI Engine](ComfyUI-Engine)** ([中文](ComfyUI-Engine-zh))
   - **[Multimodal Engines](Multimodal-Engines)** ([中文](Multimodal-Engines-zh))
+- **Studio & Applied Workflows**
+  - **[Precision Inpainting & Styling](Precision-Inpainting-and-Editing)** ([中文](Precision-Inpainting-and-Editing-zh))
 - **Networking & Access**
   - **[Tunnels & Security](Tunnels-and-Security)** ([中文](Tunnels-and-Security-zh))
 - **Safeguards & Operations**

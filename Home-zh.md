@@ -90,11 +90,15 @@ bash engine.sh list
 
 ## 4. 模組詳細教學指南索引
 
-探索各子系統與推論引擎的專屬詳細操作指南：
-
+### 核心推論引擎 (Core Inference Engines)
 1. **[Diffusers 擴散引擎教學](Diffusers-Engine-zh)**：FLUX.1-dev、SDXL、CyberRealistic XL 部署與 LoRA 權重動態熱插拔實作。
 2. **[LLM 語言模型引擎教學](LLM-Engine-zh)**：vLLM 與 Ollama 雙核心架構、OpenAI 相容串流 API 與 TTFT 延遲基準測試。
 3. **[ComfyUI 引擎教學](ComfyUI-Engine-zh)**：無頭後台進程管理、`ComfyUIClient` 工作流排程與自訂節點調用。
 4. **[多模態推論引擎教學](Multimodal-Engines-zh)**：視覺語言 (Qwen2-VL)、語音辨識 (Whisper)、向量嵌入 (MiniLM) 與視訊擴散 (CogVideoX)。
-5. **[遠端連線通道與安全設定](Tunnels-and-Security-zh)**：透過 Tailscale、Cloudflare 與 VS Code Remote 連接本地終端。
-6. **[算力守護與成本控制](Watchdog-and-Cost-Control-zh)**：自動閒置監控、防扣點機制與 Colab VM 銷毀解約協定。
+
+### 工作室與應用實戰 (Studio & Applied Workflows)
+5. **[精準局部重繪與商業造型教學](Precision-Inpainting-and-Editing-zh)**：服裝局部置換、商業服飾造型重構、以及基於 FLUX.1-Fill 之 100% 原始身分特徵凍結技術。
+
+### 基礎設施與營運 (Infrastructure & Operations)
+6. **[遠端連線通道與安全設定](Tunnels-and-Security-zh)**：透過 Tailscale、Cloudflare 與 VS Code Remote 連接本地終端。
+7. **[算力守護與成本控制](Watchdog-and-Cost-Control-zh)**：自動閒置監控、防扣點機制與 Colab VM 銷毀解約協定。
