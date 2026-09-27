@@ -104,3 +104,4 @@ Explore the detailed tutorials for each component:
 ### Infrastructure & Operations
 6. **[Networking & Remote Access](Tunnels-and-Security)**: Connecting local workstations via Tailscale, Cloudflare, and VS Code Remote.
 7. **[Safeguards & Cost Control](Watchdog-and-Cost-Control)**: Compute unit guardian, idle monitor, and automated teardown.
+8. **[Troubleshooting Guide](Troubleshooting)**: Root-cause analysis and mitigation for ComfyUI GUI loading, Tailscale UDP drops, CUDA OOM, and port conflicts.

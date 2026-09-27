@@ -110,3 +110,26 @@ Colab Model Station - ComfyUI Test Suite running against http://127.0.0.1:8188
 ALL COMFYUI TESTS PASSED SUCCESSFULLY.
 ================================================================================
 ```
+
+---
+
+## 5. Web GUI Access & Ingress Options
+
+To interact with the visual node graph directly in a web browser:
+
+1. **Cloudflare Public Tunnel (Recommended for high stability & persistent WebSockets)**:
+   ```bash
+   bash engine.sh tunnel cloudflare up 8188
+   ```
+2. **Tailscale Layer 7 HTTP Reverse Proxy**:
+   ```bash
+   bash engine.sh tunnel tailscale serve 8188
+   # Access via: http://colab-model-station:8188
+   ```
+3. **Google Colab Native In-Notebook Proxy**:
+   ```python
+   from google.colab.output import serve_kernel_port_as_window
+   serve_kernel_port_as_window(8188, anchor_text="Open ComfyUI Frontend")
+   ```
+
+For detailed root-cause analysis on WebSocket drops, UDP packet jitter, or infinite loading spinner issues, consult the [Troubleshooting Guide](Troubleshooting).

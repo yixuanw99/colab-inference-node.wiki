@@ -12,6 +12,7 @@
   - **[Tunnels & Security](Tunnels-and-Security)** ([中文](Tunnels-and-Security-zh))
 - **Safeguards & Operations**
   - **[Watchdog & Cost Control](Watchdog-and-Cost-Control)** ([中文](Watchdog-and-Cost-Control-zh))
+  - **[Troubleshooting Guide](Troubleshooting)** ([中文](Troubleshooting-zh))
 
 ---
 **Language / 語言**

@@ -102,3 +102,4 @@ bash engine.sh list
 ### 基礎設施與營運 (Infrastructure & Operations)
 6. **[遠端連線通道與安全設定](Tunnels-and-Security-zh)**：透過 Tailscale、Cloudflare 與 VS Code Remote 連接本地終端。
 7. **[算力守護與成本控制](Watchdog-and-Cost-Control-zh)**：自動閒置監控、防扣點機制與 Colab VM 銷毀解約協定。
+8. **[故障排除與診斷指南](Troubleshooting-zh)**：ComfyUI 網頁介面加載異常、Tailscale UDP 掉包、CUDA 顯存耗盡與埠口衝突排除手冊。

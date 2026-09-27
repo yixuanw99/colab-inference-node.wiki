@@ -110,3 +110,26 @@ Colab Model Station - ComfyUI Test Suite running against http://127.0.0.1:8188
 ALL COMFYUI TESTS PASSED SUCCESSFULLY.
 ================================================================================
 ```
+
+---
+
+## 5. 視覺化 Web GUI 介面連線與穿透選項
+
+若需直接於瀏覽器中使用 ComfyUI 視覺化節點畫布：
+
+1. **Cloudflare 公網安全通道（推薦，長連線 WebSocket 穩定不中斷）**：
+   ```bash
+   bash engine.sh tunnel cloudflare up 8188
+   ```
+2. **Tailscale Layer 7 HTTP 反向代理**：
+   ```bash
+   bash engine.sh tunnel tailscale serve 8188
+   # 於瀏覽器開啟：http://colab-model-station:8188
+   ```
+3. **Google Colab 原生內建視窗代理**：
+   ```python
+   from google.colab.output import serve_kernel_port_as_window
+   serve_kernel_port_as_window(8188, anchor_text="開啟 ComfyUI 前端介面")
+   ```
+
+若遇 WebSocket 斷線、Logo 無限旋轉加載或 UDP 掉包異常，請參閱 [故障排除與診斷指南](Troubleshooting-zh)。
