@@ -1,5 +1,7 @@
 # Colab Model Station Documentation Wiki
 
+> **Language**: **English** · [繁體中文](Home-zh)
+
 Welcome to the technical documentation and operation manual for **`colab-model-station`** (hosted at `colab-inference-node`).
 
 `colab-model-station` is an automated, production-grade infrastructure designed to turn Google Colab GPU runtimes into headless, private AI inference servers accessible from local workstations (macOS, Linux, WSL, Windows) via Tailscale Mesh networking, Cloudflare tunnels, or VS Code Remote Tunnels.

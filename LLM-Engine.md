@@ -1,5 +1,7 @@
 # LLM Engine (vLLM & Ollama)
 
+> **Language**: **English** · [繁體中文](LLM-Engine-zh)
+
 The **LLM Engine** provides high-throughput Large Language Model inference and OpenAI-compatible API serving. It integrates two distinct runtime backends:
 
 1. **vLLM Engine** (Port 8000): High-throughput PagedAttention server optimized for AWQ, GPTQ, and BF16 execution on enterprise GPUs.

@@ -1,5 +1,7 @@
 # Diffusers Engine (FLUX & SDXL)
 
+> **Language**: **English** · [繁體中文](Diffusers-Engine-zh)
+
 The **Diffusers Engine** provides a high-performance, headless FastAPI service on port 8000 for image generation using state-of-the-art flow transformers (**FLUX.1-dev**, **FLUX.1-schnell**) and latent diffusion (**SDXL 1.0**, **CyberRealistic XL**), featuring zero-downtime dynamic LoRA hot-swapping.
 
 ---

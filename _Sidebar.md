@@ -1,12 +1,17 @@
 ### Colab Model Station Wiki
 
-- **[Home](Home)**
+- **[Home](Home)** ([中文](Home-zh))
 - **Core Inference Engines**
-  - **[Diffusers Engine (FLUX & SDXL)](Diffusers-Engine)**
-  - **[LLM Engine (vLLM & Ollama)](LLM-Engine)**
-  - **[ComfyUI Engine (Workflows)](ComfyUI-Engine)**
-  - **[Multimodal Engines (VLM, Audio, Embedding, Video)](Multimodal-Engines)**
+  - **[Diffusers Engine](Diffusers-Engine)** ([中文](Diffusers-Engine-zh))
+  - **[LLM Engine](LLM-Engine)** ([中文](LLM-Engine-zh))
+  - **[ComfyUI Engine](ComfyUI-Engine)** ([中文](ComfyUI-Engine-zh))
+  - **[Multimodal Engines](Multimodal-Engines)** ([中文](Multimodal-Engines-zh))
 - **Networking & Access**
-  - **[Tunnels & Remote Access](Tunnels-and-Security)**
+  - **[Tunnels & Security](Tunnels-and-Security)** ([中文](Tunnels-and-Security-zh))
 - **Safeguards & Operations**
-  - **[Idle Watchdog & Cost Control](Watchdog-and-Cost-Control)**
+  - **[Watchdog & Cost Control](Watchdog-and-Cost-Control)** ([中文](Watchdog-and-Cost-Control-zh))
+
+---
+**Language / 語言**
+- [English (Source of Truth)](Home)
+- [繁體中文 (Traditional Chinese)](Home-zh)

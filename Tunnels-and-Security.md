@@ -1,5 +1,7 @@
 # Networking, Remote IDE Tunnels & Security
 
+> **Language**: **English** · [繁體中文](Tunnels-and-Security-zh)
+
 `colab-model-station` provides three independent remote networking channels to connect your local workstation, developer tools (Cursor, OpenCode, VS Code), or web clients directly to headless Google Colab GPU runtimes.
 
 ---

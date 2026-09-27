@@ -1,5 +1,7 @@
 # Idle Watchdog & Compute Unit Protection
 
+> **Language**: **English** · [繁體中文](Watchdog-and-Cost-Control-zh)
+
 Google Colab compute instances (especially premium GPUs like the NVIDIA A100 SXM4 80GB) consume paid Compute Units (CU) continuously as long as the virtual machine is allocated.
 
 Closing your browser tab or closing your laptop **does not** stop the Colab runtime; it continues running headlessly until the maximum runtime ceiling is reached (often 12 to 24 hours), which can drain hundreds of compute units in a single night.

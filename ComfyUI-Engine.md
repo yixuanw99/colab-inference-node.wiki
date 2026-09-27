@@ -1,5 +1,7 @@
 # ComfyUI Engine (Headless Workflows)
 
+> **Language**: **English** · [繁體中文](ComfyUI-Engine-zh)
+
 The **ComfyUI Engine** provides a headless, API-driven ComfyUI daemon running on port 8188. It allows workstations and automation pipelines to execute complex, node-based image generation graphs without a graphical browser interface.
 
 ---
